@@ -8,6 +8,8 @@ Nous constatons l'indisponibilité d'accès au site. Afin de mieux comprendre ce
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/e95b53e1-2ed1-4324-be28-580a7445c200)
 **collecte des symptômes**  
 
-Il est clair qu'après l'utilisation de la commande links, aucune page n'est trouvée et une erreur "Connexion refusée" apparaît. Cette situation est confirmée dans la trace Wireshark où l'adresse du directeur (IP=192.168.0.16) tente de contacter le serveur WWW (IP=192.168.0.4). En analysant de manière plus détaillée une trame spécifique que le serveur WWW renvoie au directeur, on observe que le serveur WWW envoie continuellement les flags (RST, ACK). Le flag ACK indique que le serveur a bien reçu les demandes du directeur, mais il envoie ensuite un flag RST, ce qui signifie que la connexion est interrompue.
+Il est clair qu'après l'utilisation de la commande links, aucune page n'est trouvée et une erreur "Connexion refusée" apparaît. Cette situation est confirmée dans la trace Wireshark où l'adresse du directeur (IP=192.168.0.16) tente de contacter le serveur WWW (IP=192.168.0.4). En analysant de manière plus détaillée une trame spécifique que le serveur WWW renvoie au directeur, on observe que le serveur WWW envoie continuellement les flags (RST, ACK). Le flag ACK indique que le serveur a bien reçu les demandes du directeur, mais il envoie ensuite un flag RST, ce qui signifie que la connexion est interrompue.  
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/80fcd427-6bf2-4968-9b3e-c9813b75693f)
+
 
 
