@@ -16,7 +16,9 @@ Nous constatons qu'il y a une erreur du côté du serveur Apache, ce qui m'a ame
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/01b3e252-8f3c-44df-91cc-c3d3f7157d29)  
 Suite au redémarrage du serveur Apache, j'ai utilisé la commande "ps -A" pour vérifier qu'il fonctionne correctement  
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/94a82900-a74e-4f15-b603-0a853860e74b)   
-En lançant la commande "netstat -nltp", nous avons remarqué qu'il écoutait sur le port 8080. Nous devons le modifier pour le configurer sur le port par défaut, qui est le 80.
+En lançant la commande "netstat -nltp", nous avons remarqué qu'il écoutait sur le port 8080. Nous devons le modifier pour le configurer sur le port par défaut, qui est le 80.  
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/7e615fda-415a-4bb2-a1bd-7dc80a40a59a)
+
 
 
 
