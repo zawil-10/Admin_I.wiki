@@ -26,7 +26,7 @@ Dans cette observation, il est évident que le code HTML a été transmis avec s
 ## Deuxième situation    
 ### Contexte  
 La page d'accueil du site web interne de l'entreprise qui vous consulte a toujours été accessible depuis www.formation.lab ou encore 192.168.0.4. Aujourd'hui, ce lien ne donne plus de résultats.... Étrange car le site reste pourtant accessible via 192.168.0.4/index.html.  Qu'a-t-il pu se passer ?   
-**collecte des symptômes**
+**collecte des symptômes **      
 Une fois toutes les machines démarrées, je me rends sur le client 1 pour tenter de me connecter au site [www.formation.lab](http://www.formation.lab/) en utilisant la commande links http://www.formation.lab/.
 
 
