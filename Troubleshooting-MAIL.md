@@ -40,7 +40,20 @@ Mutt a été ouvert avec succès sur le poste client 2, étant connecté en tant
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/0e33b7a2-6aac-447b-aa73-bb928c536a24)  
 Aucun nouveau courriel reçu : Échec   
 Vérification sur le serveur de messagerie pour confirmer la réception du courrier dans le fichier /var/mail/tutu : Bon            
-![image](https://github.com/zawil-10/Admin_I/assets/104717728/ee61f766-6342-4862-87dd-784296be8a21)
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/ee61f766-6342-4862-87dd-784296be8a21)    
+**Observations**  
+
+Le courriel envoyé est enregistré sur le serveur, mais la confirmation de réception pour l'utilisateur 'tutu' est impossible. Comme 'mutt' utilise 'dovecot' pour la réception des courriels des utilisateurs, la première étape consiste à examiner le fichier de configuration de 'dovecot' sur le serveur 'Mail'.   
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/a5484e97-a6eb-4da2-9585-296890b5d79f)
+
+Dans le fichier dovecot, il est observé que l'emplacement du courrier est incorrect, comme le montre l'image ci-dessus. Par conséquent, il est nécessaire de le remplacer par INBOX=/var/mail/%u  
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/7c58c944-3989-4bbe-a59e-e75ddef32820)
+
+Redémarrons le service Dovecot, puis relançons Mutt pour l'utilisateur 'tutu' afin de confirmer la réception du message  
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/64ad7753-7675-4d2c-a5ab-7956320df887)
+
+
+
   
    
 
