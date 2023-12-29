@@ -27,7 +27,13 @@ Dans cette observation, il est évident que le code HTML a été transmis avec s
 ### Contexte  
 La page d'accueil du site web interne de l'entreprise qui vous consulte a toujours été accessible depuis www.formation.lab ou encore 192.168.0.4. Aujourd'hui, ce lien ne donne plus de résultats.... Étrange car le site reste pourtant accessible via 192.168.0.4/index.html.  Qu'a-t-il pu se passer ?   
 **collecte des symptômes **      
-Une fois toutes les machines démarrées, je me rends sur le client 1 pour tenter de me connecter au site [www.formation.lab](http://www.formation.lab/) en utilisant la commande links http://www.formation.lab/.
+Une fois toutes les machines démarrées, je me rends sur le client 1 pour tenter de me connecter au site [www.formation.lab](http://www.formation.lab/) en utilisant la commande links http://www.formation.lab -force-html.        
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/35cc35e4-6fc5-4a8c-8558-dfd9eafbf323)    
+Je rencontre cette situation et décide alors de procéder à une capture Wireshark pour mieux comprendre l'origine du problème  
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/9e2a6249-4ef6-4743-8109-92a3983b7650)  
+Je constate qu'il y a une communication active entre le client et le serveur, et qu'aucune perte de données n'est observée.
+
+
 
 
 
