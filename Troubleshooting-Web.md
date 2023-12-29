@@ -33,7 +33,10 @@ Une fois toutes les machines démarrées, je me rends sur le client 1 pour tente
 Le site affiche un message d'erreur, ce qui me pousse à entreprendre une capture Wireshark afin d'approfondir la compréhension de l'origine du problème  
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/9e2a6249-4ef6-4743-8109-92a3983b7650)  
 J'observe une communication active entre le client et le serveur sans aucune perte de données, ce qui me conduit à conclure qu'il s'agit d'un problème de configuration.   
-Par conséquent, je vais examiner le contenu du fichier de configuration apache.conf en utilisant la commande cat apache.conf. 
+Par conséquent, je vais examiner le contenu du fichier de configuration apache.conf en utilisant la commande cat apache.conf.  
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/16cacc12-ec95-48b8-b046-e34da37da94d)  
+Nous constatons que le fichier apache.conf est correctement configuré, mais qu'il ne contient pas la commande DirectoryIndex index.html. Cette commande permet de définir l'ordre de priorité des fichiers index à charger lorsqu'un utilisateur accède à un répertoire sur le serveur web.
+ 
 
 
 
