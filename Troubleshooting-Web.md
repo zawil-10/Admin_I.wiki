@@ -2,5 +2,5 @@
 Le site web interne de l'entreprise que vous consulte a toujours été accessible via www.formation.lab ou bien 192.168.0.4. Malheureusement, ce site n'est plus accessible aujourd'hui. Pourriez-vous jeter un coup d'œil afin de trouver une solution au problème?    
 
 ### Première situation   
-D'abord, nous démarrons toutes les machines du réseau. Ensuite, nous procédons à la collecte des symptômes en vérifiant le fonctionnement habituel des différentes machines. Nous tentons également d'accéder au site internet en utilisant la commande :
+D'abord, nous démarrons toutes les machines du réseau. Ensuite, nous procédons à la collecte des symptômes en vérifiant le fonctionnement habituel des différentes machines. Nous tentons également d'accéder au site internet en utilisant la commande :  links http://www.formation.lab
 
