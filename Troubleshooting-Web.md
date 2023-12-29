@@ -12,7 +12,12 @@ Il est clair qu'après l'utilisation de la commande links, aucune page n'est tro
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/80fcd427-6bf2-4968-9b3e-c9813b75693f)  
 Nous allons examiner le côté du serveur web et constatons qu'Apache ne démarre pas.  
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/14ea14f9-6618-4cdc-999b-5e736939ed44)
-Nous constatons qu'il y a une erreur du côté du serveur Apache, ce qui m'a amené à exécuter les commandes suivantes :
+Nous constatons qu'il y a une erreur du côté du serveur Apache, ce qui m'a amené à exécuter les commandes suivantes :  
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/01b3e252-8f3c-44df-91cc-c3d3f7157d29)  
+Suite au redémarrage du serveur Apache, j'ai utilisé la commande "ps -A" pour vérifier qu'il fonctionne correctement  
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/94a82900-a74e-4f15-b603-0a853860e74b)
+
+
 
 
 
