@@ -23,7 +23,9 @@ Après avoir modifié le numéro de port, j'ai tenté à nouveau d'accéder au s
 Ensuite, j'ai réalisé une capture Wireshark entre le client1 et le switch pour examiner ce qui se déroule à ce niveau.   
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/46111417-788a-4c64-8b62-7365d3cdb392)      
 Dans cette observation, il est évident que le code HTML a été transmis avec succès, comme en atteste l'affichage du statut 200, indiquant un succès d'envoi.   
-### Deuxième situation 
+## Deuxième situation    
+### Contexte  
+La page d'accueil du site web interne de l'entreprise qui vous consulte a toujours été accessible depuis www.formation.lab ou encore 192.168.0.4. Aujourd'hui, ce lien ne donne plus de résultats.... Étrange car le site reste pourtant accessible via 192.168.0.4/index.html.  Qu'a-t-il pu se passer ?
 
 
 
