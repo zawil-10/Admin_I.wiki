@@ -35,7 +35,16 @@ Le site affiche un message d'erreur, ce qui me pousse à entreprendre une captur
 J'observe une communication active entre le client et le serveur sans aucune perte de données, ce qui me conduit à conclure qu'il s'agit d'un problème de configuration.   
 Par conséquent, je vais examiner le contenu du fichier de configuration apache.conf en utilisant la commande cat apache.conf.  
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/16cacc12-ec95-48b8-b046-e34da37da94d)  
-Nous constatons que le fichier apache.conf est correctement configuré, mais qu'il ne contient pas la commande DirectoryIndex index.html. Cette commande permet de définir l'ordre de priorité des fichiers index à charger lorsqu'un utilisateur accède à un répertoire sur le serveur web.
+Nous constatons que le fichier apache.conf est correctement configuré, mais qu'il ne contient pas la commande DirectoryIndex index.html. Cette commande permet de définir l'ordre de priorité des fichiers index à charger lorsqu'un utilisateur accède à un répertoire sur le serveur web.   
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/cfc763a6-1413-47b5-804c-1fd31be696cc)  
+Une fois que j'ai intégré la commande DirectoryIndex index.html dans le fichier apache.conf, je retourne sur le client1 pour vérifier s'il peut accéder au site formation.lab.  
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/aac1747d-5069-4e04-97f5-9186ba3c401c)   
+Nous constatons que le client peut effectivement accéder au site.    
+Ensuite, nous réalisons une capture d'écran supplémentaire pour confirmer le bon fonctionnement et vérifier qu'il y a bien un échange de données.  
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/06aef0a6-9d9f-4142-bde9-3c24f085acc1)
+
+
+
  
 
 
