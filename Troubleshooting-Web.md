@@ -3,7 +3,7 @@ Le site web interne de l'entreprise que vous consulte a toujours été accessibl
 
 ### Première situation  
 Pour un premier temps on met tous les machine du réseau en mode start.   
-Collecte des symptômes  
+**Collecte des symptômes**  
 On démarrer les différentes machines pour voir si elles fonctionnent     normalement 
 On essaie de se connecter sur le site internet en faisant :
  links http://www.formation.lab
