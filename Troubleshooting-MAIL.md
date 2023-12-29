@@ -26,7 +26,9 @@ Ensuite, de retour sur le poste client, nous passons à l'utilisateur toto et r�
 Ensuite, je tente d'envoyer des e-mails entre ces deux utilisateurs pour vérifier que la communication entre eux est établie.  
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/f3dcfb48-20ff-4b97-a912-0d460d5b8988)  
 
-![image](https://github.com/zawil-10/Admin_I/assets/104717728/46e5931e-685f-4a8d-97bb-cc652abfadad)
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/46e5931e-685f-4a8d-97bb-cc652abfadad)  
+
+# Situation   
 
   
 
