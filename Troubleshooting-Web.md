@@ -21,7 +21,7 @@ En lançant la commande "netstat -nltp", nous avons remarqué qu'il écoutait su
 Après avoir modifié le numéro de port, j'ai tenté à nouveau d'accéder au site depuis le client1 et voici le résultat obtenu   
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/2991f0ea-676d-419d-a65e-1aecead47e87)  
 Ensuite, j'ai réalisé une capture Wireshark entre le client1 et le switch pour examiner ce qui se déroule à ce niveau.   
-![image](https://github.com/zawil-10/Admin_I/assets/104717728/46111417-788a-4c64-8b62-7365d3cdb392)   
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/46111417-788a-4c64-8b62-7365d3cdb392)      
 Dans cette observation, il est évident que le code HTML a été transmis avec succès, comme en atteste l'affichage du statut 200, indiquant un succès d'envoi.
 
 
