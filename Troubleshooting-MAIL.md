@@ -28,7 +28,7 @@ Ensuite, je tente d'envoyer des e-mails entre ces deux utilisateurs pour vérifi
 
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/46e5931e-685f-4a8d-97bb-cc652abfadad)  
 
-# Situation   
+# Situation 2     
 
   
 
