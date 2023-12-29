@@ -5,8 +5,8 @@ Les employés savent consulter leurs emails via mutt, mais n'arrivent pas à en 
 Mettre en marche l'ensemble des serveurs distincts (DHCP, Resolver, SOA, Mail )  
 
 **Collecte de données**  
-État vérifié des serveurs HHCP et MAIL à l'aide des commandes (ps -A et netstat -nltp) : OK     
-Ping réussi vers 192.168.0.2 depuis le serveur pour confirmer la connectivité avec le serveur mail : OK   
+État vérifié des serveurs HHCP et MAIL à l'aide des commandes (ps -A et netstat -nltp) : Bon      
+Ping réussi vers 192.168.0.2 depuis le serveur pour confirmer la connectivité avec le serveur mail : Bon    
 Tentative d'envoi d'un email via Mutt depuis le poste client 1 sous l'utilisateur toto : Échec de la session SMTP    
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/e65ad272-e337-4249-8066-f25cca057839)  
 
@@ -30,7 +30,19 @@ Ensuite, je tente d'envoyer des e-mails entre ces deux utilisateurs pour vérifi
 
 # Situation 2      
 ## Symptôme     
-Les employés se plaignent de ne pas savoir consulter leurs mails via mutt    
+Les employés se plaignent de ne pas savoir consulter leurs mails via mutt  
+### Première manipulation   
+Mettre en marche l'ensemble des serveurs distincts (DHCP, Resolver, SOA, Mail )  
+État des divers serveurs vérifié via les commandes (ps -A et netstat -nltp) : Bon    
+Ping réussi vers l'adresse IP du serveur pour confirmer la connectivité avec le serveur mail : Bon    
+Envoi d'un e-mail via Mutt depuis le poste client 1 (utilisateur toto) à l'adresse tutu@formation.lab : Bon   
+Mutt a été ouvert avec succès sur le poste client 2, étant connecté en tant qu'utilisateur tutu  
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/0e33b7a2-6aac-447b-aa73-bb928c536a24)  
+Aucun nouveau courriel reçu : Échec   
+Vérification sur le serveur de messagerie pour confirmer la réception du courrier dans le fichier /var/mail/tutu : Bon            
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/ee61f766-6342-4862-87dd-784296be8a21)
+  
+   
 
   
 
