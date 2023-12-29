@@ -1,3 +1,3 @@
+# Situation 1            
 ## Symptôme    
-Les employés savent consulter leurs emails via mutt, mais n'arrivent pas à en envoyer.      
-# Situation 1   
+Les employés savent consulter leurs emails via mutt, mais n'arrivent pas à en envoyer.  
