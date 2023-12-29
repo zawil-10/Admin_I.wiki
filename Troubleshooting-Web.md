@@ -19,7 +19,10 @@ Suite au redémarrage du serveur Apache, j'ai utilisé la commande "ps -A" pour 
 En lançant la commande "netstat -nltp", nous avons remarqué qu'il écoutait sur le port 8080. Nous devons le modifier pour le configurer sur le port par défaut, qui est le 80.  
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/7e615fda-415a-4bb2-a1bd-7dc80a40a59a)   
 Après avoir modifié le numéro de port, j'ai tenté à nouveau d'accéder au site depuis le client1 et voici le résultat obtenu   
-![image](https://github.com/zawil-10/Admin_I/assets/104717728/2991f0ea-676d-419d-a65e-1aecead47e87)
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/2991f0ea-676d-419d-a65e-1aecead47e87)  
+Ensuite, j'ai réalisé une capture Wireshark entre le client1 et le switch pour examiner ce qui se déroule à ce niveau.   
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/8cf68173-d01b-4700-8e5e-d27c9aa817c6)
+
 
 
 
