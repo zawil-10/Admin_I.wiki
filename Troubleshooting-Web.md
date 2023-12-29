@@ -3,6 +3,7 @@ Le site web interne de l'entreprise que vous consulte a toujours été accessibl
 
 ### Première situation   
 D'abord, nous démarrons toutes les machines du réseau. Ensuite, nous procédons à la collecte des symptômes en vérifiant le fonctionnement habituel des différentes machines. Nous tentons également d'accéder au site internet en utilisant la commande :  links http://www.formation.lab
-![image](https://github.com/zawil-10/Admin_I/assets/104717728/5d0f3b96-3938-42e4-952b-177cf85943c6)
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/5d0f3b96-3938-42e4-952b-177cf85943c6)  
+Nous constatons l'indisponibilité d'accès au site. Afin de mieux comprendre ce qui se passe, nous allons effectuer une capture Wireshark sur le client-1.  
 
 
