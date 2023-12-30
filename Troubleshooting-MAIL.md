@@ -13,7 +13,7 @@ Tentative d'envoi d'un email via Mutt depuis le poste client 1 sous l'utilisateu
 **Observations**   
 La connexion au serveur est bonne. Comme le problème concerne l'envoi d'e-mails, cela indique probablement un problème de configuration avec Postfix, qui est probablement à l'origine du souci  
 
-**Souligner le problème **   
+**Souligner le problème**     
 Une erreur est repérée dans le fichier de configuration main.cf à la ligne dédiée à l'adresse du réseau  
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/ecf84fef-d665-49aa-af08-15819c3cbd7c)  
 Étant donné que l'adresse du réseau autorisant les connexions SMTP est définie comme 182.168.0.0/24, les clients situés sur le réseau 192.168.0.0/24 ne peuvent pas établir de connexion avec Postfix sur le serveur, empêchant ainsi l'envoi de courriels  
@@ -27,6 +27,14 @@ Ensuite, je tente d'envoyer des e-mails entre ces deux utilisateurs pour vérifi
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/f3dcfb48-20ff-4b97-a912-0d460d5b8988)  
 
 ![image](https://github.com/zawil-10/Admin_I/assets/104717728/46e5931e-685f-4a8d-97bb-cc652abfadad)  
+
+ Maintenant, pour vérifier si l'envoi du mail fonctionne correctement, je vais réaliser une capture Wireshark. Selon les résultats obtenus, je recherche la confirmation de l'acceptation de l'email par le serveur SMTP avec le code 250 OK, indiquant son acceptation réussie pour la livraison. Ensuite, je repère le paquet contenant les données du message, incluant l'en-tête et le corps de l'email. Enfin, je recherche le paquet de réponse de fin envoyé par le serveur SMTP, généralement marqué par "QUIT".  
+
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/5fd3d92f-8131-47e6-8cb5-c2539276945d)  
+
+![image](https://github.com/zawil-10/Admin_I/assets/104717728/433bd7ce-0f40-4911-a710-f84e7681fe7a)
+
+
 
 # Situation 2      
 ## Symptôme     
